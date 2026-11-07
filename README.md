@@ -78,6 +78,12 @@ Miscellaneous CAD files for 3D printing etc.
     <td><a href="25-Cable-Tie-Block.step">STEP</a></td>
     <td>Twist-in cable tie for an <a href="https://8020.net/">80/20</a> 25-Series or 10-Series extrusion.</td>
   </tr>
+  <tr>
+    <td><img width="100" height="100" style="min-width:100px;" src="25-Cable-Tie-Twin.png"></td>
+    <td><a href="25-Cable-Tie-Twin.FCStd">FCStd</a></td>
+    <td><a href="25-Cable-Tie-Twin.step">STEP</a></td>
+    <td>Twin twist-in cable tie for an <a href="https://8020.net/">80/20</a> 25-Series or 10-Series extrusion.</td>
+  </tr>
   </tr>
     <td><img width="100" height="100" style="min-width:100px;" src="Cable-Tie-Pad.png"></td>
     <td><a href="Cable-Tie-Pad.FCStd">FCStd</a></td>
